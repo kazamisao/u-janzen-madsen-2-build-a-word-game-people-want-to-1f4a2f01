@@ -1,0 +1,121 @@
+/* Doubletake — big type, high contrast, the hinge word always in amber. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", Verdana, sans-serif;
+  background: #fdf6e9;
+  color: #1e2a38;
+}
+
+#app { max-width: 1180px; margin: 0 auto; padding: 28px 32px 40px; }
+
+h1.logo {
+  font-size: 76px; margin: 26px 0 4px; letter-spacing: 1px; text-align: center;
+  color: #14264a;
+}
+h1.logo .take { color: #c1272d; }
+
+.rule {
+  text-align: center; font-size: 34px; font-weight: 700; margin: 10px 0 6px;
+}
+.rule .hinge-word { background: #f2a007; padding: 0 10px; border-radius: 8px; }
+
+.hinge-word { background: #f2a007; padding: 0 8px; border-radius: 7px; font-weight: 800; }
+
+.sub { text-align: center; font-size: 21px; color: #4a4a44; margin: 4px 0 22px; }
+
+.example {
+  background: #fff; border: 3px solid #14264a; border-radius: 16px;
+  padding: 20px 26px; margin: 0 auto 18px; max-width: 880px;
+}
+.example .sentence { font-size: 30px; text-align: center; margin: 4px 0 14px; }
+.example .mini-meanings { display: flex; gap: 14px; }
+.mini {
+  flex: 1; border-radius: 12px; padding: 10px 14px; font-size: 19px;
+  background: #eef4f4; border: 2px solid #0e7c7b;
+}
+.mini b { display: block; font-size: 17px; letter-spacing: 2px; color: #0e7c7b; }
+
+.howto {
+  display: flex; gap: 14px; max-width: 880px; margin: 0 auto 24px;
+}
+.howto div {
+  flex: 1; background: #14264a; color: #fdf6e9; border-radius: 12px;
+  padding: 12px 16px; font-size: 19px; text-align: center;
+}
+.howto b { color: #f2a007; display: block; font-size: 22px; margin-bottom: 2px; }
+
+button {
+  font: inherit; cursor: pointer; border-radius: 12px; border: 3px solid #14264a;
+  background: #fff; color: #1e2a38; padding: 10px 22px; font-size: 22px; font-weight: 700;
+}
+button:hover { transform: translateY(-1px); }
+button.primary { background: #c1272d; border-color: #c1272d; color: #fff; }
+button.ghost { border-color: #8a8a80; color: #4a4a44; }
+.center { text-align: center; }
+button.big { font-size: 28px; padding: 14px 42px; }
+
+.topbar {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 21px; font-weight: 700; color: #14264a; margin-bottom: 6px;
+}
+.topbar .score { color: #c1272d; }
+
+.clue {
+  background: #14264a; color: #fdf6e9; border-radius: 12px; text-align: center;
+  font-size: 27px; padding: 12px 18px; margin-bottom: 20px;
+}
+.clue small { display: block; font-size: 16px; letter-spacing: 3px; color: #f2a007; }
+
+.sentence-line {
+  min-height: 92px; background: #fff; border: 3px dashed #8a8a80; border-radius: 16px;
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 14px 16px;
+  margin-bottom: 18px;
+}
+.sentence-line .placeholder { color: #8a8a80; font-size: 22px; margin: 0 auto; }
+
+.tile {
+  font-size: 25px; font-weight: 700; padding: 10px 16px; border-radius: 12px;
+  border: 3px solid #14264a; background: #fff; box-shadow: 0 3px 0 #14264a;
+}
+.tile.hinge {
+  background: #f2a007; border-color: #8a5a00; box-shadow: 0 3px 0 #8a5a00;
+}
+.tile:disabled { opacity: 0.35; box-shadow: none; }
+.tile.hinted { outline: 5px solid #c1272d; outline-offset: 2px; }
+
+.tray { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 20px; }
+
+.controls { display: flex; gap: 14px; justify-content: center; }
+.feedback { text-align: center; font-size: 23px; font-weight: 700; min-height: 34px; margin-top: 14px; }
+.feedback.bad { color: #c1272d; }
+.feedback.good { color: #0e7c7b; }
+
+.reveal-sentence {
+  font-size: 38px; text-align: center; background: #fff; border: 3px solid #14264a;
+  border-radius: 16px; padding: 22px 26px; margin-bottom: 18px; line-height: 1.35;
+}
+.reveal-sentence .hinge-word { background: #f2a007; padding: 0 10px; border-radius: 8px; font-weight: 800; }
+
+.panels { display: flex; gap: 18px; margin-bottom: 20px; }
+.panel {
+  flex: 1; background: #fff; border: 3px solid #0e7c7b; border-radius: 16px;
+  padding: 16px 20px; text-align: center;
+}
+.panel h2 { margin: 0 0 4px; font-size: 21px; letter-spacing: 3px; color: #0e7c7b; }
+.panel h3 { margin: 0 0 8px; font-size: 34px; color: #14264a; }
+.panel p { font-size: 21px; margin: 8px 0 2px; }
+.panel svg { width: 190px; height: 140px; }
+
+.round-score { text-align: center; font-size: 30px; font-weight: 800; color: #c1272d; margin-bottom: 16px; }
+
+.final-score { text-align: center; font-size: 64px; font-weight: 800; color: #14264a; margin: 8px 0 2px; }
+.final-sub { text-align: center; font-size: 23px; color: #4a4a44; margin-bottom: 20px; }
+.made-list { max-width: 880px; margin: 0 auto 24px; }
+.made-list div {
+  background: #fff; border: 2px solid #14264a; border-radius: 12px;
+  font-size: 22px; padding: 10px 18px; margin-bottom: 10px;
+}
+.made-list .hinge-word { background: #f2a007; padding: 0 7px; border-radius: 6px; font-weight: 800; }
